@@ -1,0 +1,10 @@
+{
+ "ia": "K-ALMA",
+ "automacoes": [
+  {
+   "nome": "lembrar rotina de cuidados",
+   "quando": "sempre, em segundo plano",
+   "salva": "memoria/memoria.json"
+  }
+ ]
+}

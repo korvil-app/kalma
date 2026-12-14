@@ -1,0 +1,10 @@
+{
+ "ia": "K-ALMA",
+ "memoria": [],
+ "regra": "salvar automaticamente toda conversa, decisão e evolução; nunca apagar, só adicionar e organizar",
+ "exemplos_do_foco": [
+  "saúde",
+  "beleza",
+  "bem-estar"
+ ]
+}
