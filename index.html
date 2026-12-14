@@ -6,7 +6,15 @@ header p{color:#b3b3b3;font-size:1.1rem}.card{background:#0c0c0c;border:1px soli
 .card video,.card img{width:min(100%,560px);border-radius:16px;display:block;margin:14px auto}
 .acoes{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:16px 0}
 .btn{background:#e2e8f0;color:#000;font-weight:900;text-decoration:none;border:0;border-radius:999px;padding:13px 20px;cursor:pointer;font-size:1rem}
-.btn.sec{background:transparent;color:#e2e8f0;border:1px solid #e2e8f0}</style></head><body>
+.btn.sec{background:transparent;color:#e2e8f0;border:1px solid #e2e8f0}</style><link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#050b14">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="K-ALMA">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+</head><body>
 <header><h1>K-ALMA</h1><p>Saúde, beleza e cuidados</p>
 <div class="acoes"><a class="btn sec" href="index.html">Página inicial</a><a class="btn sec" href="logotipo.html">Logotipo e vídeo</a></div>
 <div class="acoes"><button class="btn" onclick="baixar()">BAIXAR ARQUIVO COMPLETO</button>
@@ -21,4 +29,5 @@ function baixarMidia(btn,tipo,nome){const el=btn.closest('.card').querySelector(
 function codigo(){return '<!DOCTYPE html>\n'+document.documentElement.outerHTML}
 function baixar(){const b=new Blob([codigo()],{type:'text/html'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=document.title+'.html';a.click();document.getElementById('msg').textContent='Download iniciado.'}
 async function copiar(){try{await navigator.clipboard.writeText(codigo());document.getElementById('msg').textContent='Código completo copiado.'}catch(e){document.getElementById('msg').textContent='Não consegui copiar aqui — usa o BAIXAR ARQUIVO COMPLETO.'}}
-</script></body></html>
+</script><script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}</script>
+</body></html>
