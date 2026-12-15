@@ -1,0 +1,122 @@
+{
+  "pacote": "kalma",
+  "nicho": "saude e beleza",
+  "regra": "cada setor so no nicho dele; combinado por eventos korvil",
+  "pronuncia": "nomes falados sem ponto e sem traco",
+  "ias": [
+    {
+      "id": "kai",
+      "nomeFalado": "KAI",
+      "donaDe": "texto",
+      "relacao": "parceira por evento, sem invadir o nicho"
+    },
+    {
+      "id": "konversa",
+      "nomeFalado": "K ONVERSA",
+      "donaDe": "voz",
+      "relacao": "parceira por evento, sem invadir o nicho"
+    },
+    {
+      "id": "kor",
+      "nomeFalado": "KOR",
+      "donaDe": "camera e imagem",
+      "relacao": "parceira por evento, sem invadir o nicho"
+    },
+    {
+      "id": "keditor",
+      "nomeFalado": "K EDITOR",
+      "donaDe": "edicao final",
+      "relacao": "parceira por evento, sem invadir o nicho"
+    },
+    {
+      "id": "kbd",
+      "nomeFalado": "K B D",
+      "donaDe": "dado e banco",
+      "relacao": "parceira por evento, sem invadir o nicho"
+    },
+    {
+      "id": "alfa",
+      "nomeFalado": "Alfa",
+      "donaDe": "perfil e backup",
+      "relacao": "parceira por evento, sem invadir o nicho"
+    },
+    {
+      "id": "sok",
+      "nomeFalado": "S O K",
+      "donaDe": "sistema e controladores",
+      "relacao": "parceira por evento, sem invadir o nicho"
+    },
+    {
+      "id": "forja",
+      "nomeFalado": "Forja",
+      "donaDe": "execucao e construcao",
+      "relacao": "parceira por evento, sem invadir o nicho"
+    },
+    {
+      "id": "omega",
+      "nomeFalado": "Omega",
+      "donaDe": "comandos",
+      "relacao": "parceira por evento, sem invadir o nicho"
+    },
+    {
+      "id": "klone",
+      "nomeFalado": "K LONE",
+      "donaDe": "clonagem",
+      "relacao": "parceira por evento, sem invadir o nicho"
+    },
+    {
+      "id": "sistemak",
+      "nomeFalado": "Sistema K",
+      "donaDe": "nucleo",
+      "relacao": "parceira por evento, sem invadir o nicho"
+    },
+    {
+      "id": "ktp",
+      "nomeFalado": "K T P",
+      "donaDe": "treino",
+      "relacao": "parceira por evento, sem invadir o nicho"
+    },
+    {
+      "id": "kafortunado",
+      "nomeFalado": "K AFORTUNADO",
+      "donaDe": "dinheiro",
+      "relacao": "parceira por evento, sem invadir o nicho"
+    },
+    {
+      "id": "kalma",
+      "nomeFalado": "K ALMA",
+      "donaDe": "saude e beleza",
+      "relacao": "dona deste pacote"
+    },
+    {
+      "id": "kloja",
+      "nomeFalado": "K LOJA",
+      "donaDe": "loja e checkout",
+      "relacao": "parceira por evento, sem invadir o nicho"
+    },
+    {
+      "id": "komfome",
+      "nomeFalado": "K OMFOME",
+      "donaDe": "comida",
+      "relacao": "parceira por evento, sem invadir o nicho"
+    }
+  ],
+  "eventos": [
+    "korvil:kalma-rotina",
+    "korvil:kalma-sono",
+    "korvil:kalma-registro",
+    "korvil:evolucao"
+  ],
+  "evolucaoCompartilhada": "melhoria aprendida num setor vira evento korvil evolucao para as outras IAs aplicarem so no nicho delas, sem duplicar funcao",
+  "limites": {
+    "voz": "so konversa",
+    "camera": "so kor",
+    "edicaoFinal": "so keditor",
+    "texto": "so kai",
+    "dadoBanco": "so kbd",
+    "dinheiro": "so kafortunado",
+    "lojaCheckout": "so kloja",
+    "comida": "so komfome",
+    "saudeBeleza": "so kalma"
+  }
+}

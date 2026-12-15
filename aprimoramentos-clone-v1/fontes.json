@@ -1,0 +1,31 @@
+{
+  "confirmadasEm": "2026-12-15",
+  "fontes": [
+    {
+      "ia": "ChatGPT",
+      "tema": "saude, dieta, treino, sono e exames; apoio sem substituir cuidado medico; mapeamento anterior do dono: 31 exemplos de fitness e saude",
+      "url": "http://openai.com/index/introducing-chatgpt-health/"
+    },
+    {
+      "ia": "Gemini",
+      "tema": "rotina de saude e bem estar e rastreador fitness personalizado na Busca",
+      "url": "https://blog.google/intl/en-ie/products/search-io-2026/"
+    },
+    {
+      "ia": "Meta AI",
+      "tema": "assistente geral nos apps da Meta",
+      "url": "https://about.fb.com/news/2024/04/meta-ai-assistant-built-with-llama-3/"
+    },
+    {
+      "ia": "Groq",
+      "tema": "baixa latencia importante em saude e financas",
+      "url": "https://console.groq.com/docs/libraries"
+    },
+    {
+      "ia": "Grok",
+      "tema": "nao indicado para decisao autonoma em medicina sem supervisao humana",
+      "url": "https://data.x.ai/2026-04-07-grok-4-20-model-card.pdf"
+    }
+  ],
+  "naoConfirmado": "Muse da Meta em pagina oficial especifica de saude nao confirmada nesta busca; nao inventado."
+}
