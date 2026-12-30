@@ -1,0 +1,12 @@
+{
+  "funcao": "rotina-pele",
+  "categoria": "cuidado",
+  "dona": "K-ALMA",
+  "entrada": {
+    "type": "string"
+  },
+  "saida": {
+    "ok": "boolean",
+    "resultado": "string"
+  }
+}

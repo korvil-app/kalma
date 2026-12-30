@@ -1,0 +1,12 @@
+{
+  "funcao": "medidas-corpo",
+  "categoria": "corpo",
+  "dona": "K-ALMA",
+  "entrada": {
+    "type": "string"
+  },
+  "saida": {
+    "ok": "boolean",
+    "resultado": "string"
+  }
+}

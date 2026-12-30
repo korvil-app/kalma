@@ -1,0 +1,12 @@
+{
+  "funcao": "registrar-peso",
+  "categoria": "saude",
+  "dona": "K-ALMA",
+  "entrada": {
+    "type": "string"
+  },
+  "saida": {
+    "ok": "boolean",
+    "resultado": "string"
+  }
+}

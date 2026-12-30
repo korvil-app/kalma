@@ -1,0 +1,12 @@
+{
+  "funcao": "historico-saude",
+  "categoria": "saude",
+  "dona": "K-ALMA",
+  "entrada": {
+    "type": "string"
+  },
+  "saida": {
+    "ok": "boolean",
+    "resultado": "string"
+  }
+}

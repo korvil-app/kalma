@@ -1,0 +1,12 @@
+{
+  "funcao": "registrar-pressao",
+  "categoria": "saude",
+  "dona": "K-ALMA",
+  "entrada": {
+    "type": "string"
+  },
+  "saida": {
+    "ok": "boolean",
+    "resultado": "string"
+  }
+}

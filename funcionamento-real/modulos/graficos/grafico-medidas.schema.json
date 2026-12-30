@@ -1,0 +1,12 @@
+{
+  "funcao": "grafico-medidas",
+  "categoria": "graficos",
+  "dona": "K-ALMA",
+  "entrada": {
+    "type": "string"
+  },
+  "saida": {
+    "ok": "boolean",
+    "resultado": "string"
+  }
+}

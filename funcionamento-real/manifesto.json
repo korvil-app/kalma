@@ -1,0 +1,59 @@
+{
+  "ia": "K-ALMA",
+  "repo": "korvil-app/kalma",
+  "funcao": "saude, corpo e cuidado",
+  "versao": "2026-12-30.1",
+  "ativacao": "automatica ao abrir",
+  "pecas": [
+    {
+      "nome": "Chart.js",
+      "url": "https://github.com/chartjs/Chart.js",
+      "licenca": "MIT",
+      "uso": "graficos"
+    },
+    {
+      "nome": "Dexie",
+      "url": "https://github.com/dexie/Dexie.js",
+      "licenca": "Apache-2.0",
+      "uso": "registro local"
+    }
+  ],
+  "categorias": {
+    "saude": [
+      "registrar-peso",
+      "registrar-sono",
+      "registrar-agua",
+      "registrar-pressao",
+      "historico-saude"
+    ],
+    "corpo": [
+      "medidas-corpo",
+      "imc",
+      "evolucao-corpo",
+      "postura-base",
+      "respiracao"
+    ],
+    "cuidado": [
+      "rotina-pele",
+      "rotina-cabelo",
+      "lembrete-cuidado",
+      "diario-bem-estar",
+      "meta-saude"
+    ],
+    "graficos": [
+      "grafico-peso",
+      "grafico-sono",
+      "grafico-medidas",
+      "comparar-periodo",
+      "exportar-saude"
+    ]
+  },
+  "regras": [
+    "um dono por funcao",
+    "sem apagar antigo",
+    "sem segredos",
+    "licenca respeitada",
+    "compactacao sem perda com hash",
+    "buscador confere licenca antes"
+  ]
+}
