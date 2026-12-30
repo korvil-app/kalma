@@ -1,0 +1,1485 @@
+{
+  "versao": "2026-12-30.1",
+  "geradoEm": "2026-12-30T18:17:04.417833+00:00",
+  "sequencia": [
+    "alfa guarda e lembra",
+    "kai entende, decide e comanda",
+    "kbd monta logica e codigo",
+    "kor ve camera, tela e imagem",
+    "konversa fala, ouve e traduz",
+    "forja constroi e instala",
+    "omega executa e conclui",
+    "ktp treina todas",
+    "alfa aprende e atualiza os pesos"
+  ],
+  "mentalidade": [
+    "um dono por funcao, sem duplicar funcao, todas funcionando ao mesmo tempo combinadas",
+    "nunca apagar nem substituir versoes antigas; versao nova entra como arquivo novo",
+    "baixar arquivo completo e copiar codigo completo sempre visiveis, nunca travado",
+    "auto-save de tudo, sem botao de salvar",
+    "chaves e tokens so no cofre do aparelho, nunca em codigo, repo, download ou copia",
+    "nao mudar nada que KORVIL nao mandou mudar",
+    "so chamar de real o que foi testado; teste no aparelho dele e a prova",
+    "aprender com cada uso, ideia nova e correcao, atualizando indice, treino e pesos",
+    "nomes falados sem ponto nem traco: Kai, KBD, KOR, Sok, Kod"
+  ],
+  "repos": {
+    "alfa": {
+      "ia": "ALFA",
+      "funcao": "cerebro, memoria, fonte, backup e laboratorio",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "laboratorio/renderizador.html",
+        "prompt-master/",
+        "cerebro/",
+        "funcionamento-real/"
+      ]
+    },
+    "kai": {
+      "ia": "K-A.I",
+      "funcao": "pensamento, ideias e prompts, zero voz",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "prompt-master/index.html",
+        "funcionamento-real/"
+      ]
+    },
+    "kbd": {
+      "ia": "K-B.D",
+      "funcao": "logica, dados e codigo em todas as linguagens, incluindo K-O.D",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "versoes/interna/logica/",
+        "funcionamento-real/"
+      ]
+    },
+    "kor": {
+      "ia": "K-O.R",
+      "funcao": "cameras, imagens, visual e construcao",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "konversa": {
+      "ia": "K-ONVERSA",
+      "funcao": "toda voz, conversa, mensagens e pronuncia",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "index.html (dicionario de pronuncia)",
+        "funcionamento-real/"
+      ]
+    },
+    "keditor": {
+      "ia": "K-EDITOR",
+      "funcao": "imagem e video",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "sok": {
+      "ia": "S.O.K",
+      "funcao": "sistema operacional, controla tudo",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "forja": {
+      "ia": "FORJA",
+      "funcao": "gera, cria, constroi e instala",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "k-onvertor/",
+        "funcionamento-real/"
+      ]
+    },
+    "omega": {
+      "ia": "OMEGA",
+      "funcao": "executa e conclui",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "sistemak": {
+      "ia": "SISTEMA K",
+      "funcao": "documentos e servicos",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "ktp": {
+      "ia": "K-TP",
+      "funcao": "treinamento personalizado e treina as IAs",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "versoes/interna/treinamento/",
+        "funcionamento-real/"
+      ]
+    },
+    "kafortunado": {
+      "ia": "K-AFORTUNADO",
+      "funcao": "financas e empreendedorismo",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "kalma": {
+      "ia": "K-ALMA",
+      "funcao": "saude e beleza",
+      "arquivos": 103,
+      "bytes": 95739,
+      "pastas": {
+        "funcionamento-real": 103
+      },
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "kloja": {
+      "ia": "K.L",
+      "funcao": "so vende, a loja",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "komfome": {
+      "ia": "K-OMFOME",
+      "funcao": "so comida",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "klone": {
+      "ia": "K-LONE",
+      "funcao": "clona e recria personalizado, sem plagio",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "kod": {
+      "ia": "K-O.D",
+      "funcao": "linguagem propria KORVIL",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "linguagem/",
+        "funcionamento-real/"
+      ]
+    }
+  },
+  "arquivos": [
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/README.md",
+      "tamanho": 290,
+      "sha": "e85e9b3f1027e26d646286af01e326e9dc1f892c",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/buscador-importador.js",
+      "tamanho": 249,
+      "sha": "064f91745534ee0a20939f5d22220ece2b551d51",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/buscador-importador.py",
+      "tamanho": 790,
+      "sha": "c4f173f825dc5dcaa8d565d1535b6c112aa1cfb3",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/compactacao.js",
+      "tamanho": 237,
+      "sha": "26e9c058fb61a097287f6cc7376ad23758b883bd",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/corretor-identificador.js",
+      "tamanho": 309,
+      "sha": "3455f69b1eda437fc5993fc07e3b5ea066878988",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/index.html",
+      "tamanho": 3512,
+      "sha": "54c2aa61e52f6c4905adf5c1e9af7b138aa47620",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "pagina",
+      "extensao": "html",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/konector.js",
+      "tamanho": 202,
+      "sha": "a395fdb55208eb8b7b7304b58d0324d05e5bdeca",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/manifesto.json",
+      "tamanho": 1219,
+      "sha": "31d3b6c65508af91fc1246720f4a4e79516d8e08",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/nucleo.js",
+      "tamanho": 2493,
+      "sha": "062922e2975e8f71d764b2da73f7327e1cab81f6",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/saude/historico-saude.js",
+      "tamanho": 638,
+      "sha": "3ebcc8d98f82e709fa4e8396071aead831adc191",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/saude/historico-saude.py",
+      "tamanho": 398,
+      "sha": "b0a6b09317684209a9504658fea355ffec47a685",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/saude/historico-saude.schema.json",
+      "tamanho": 183,
+      "sha": "fe6736ebb093cf271cc20da04e4e4b13abf652cc",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/saude/registrar-agua.js",
+      "tamanho": 633,
+      "sha": "3af6ef1b6b820134721cad7f9cdb7e51706f832d",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/saude/registrar-agua.py",
+      "tamanho": 395,
+      "sha": "db8d3579b952e74b637500a3caebf93ea32cc7ac",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/saude/registrar-agua.schema.json",
+      "tamanho": 182,
+      "sha": "90b0c777cbe3f47fb061d46a71066810d770a7ea",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/saude/registrar-peso.js",
+      "tamanho": 633,
+      "sha": "f276e791aaf6fd2ab957cfd8f4af9e53d0b96ab3",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/saude/registrar-peso.py",
+      "tamanho": 395,
+      "sha": "e558788a2a9790b05f3d1c04e9000d878775a4de",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/saude/registrar-peso.schema.json",
+      "tamanho": 182,
+      "sha": "bf2c2290c0320f8ccc2cf9d2cb740e4b38a19d33",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/saude/registrar-pressao.js",
+      "tamanho": 648,
+      "sha": "14d14820b21150b5b0a6d3b5b6cdbb025f4b82f2",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/saude/registrar-pressao.py",
+      "tamanho": 404,
+      "sha": "53a9b3617174b195b50d4707c32cebcd40acf1a2",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/saude/registrar-pressao.schema.json",
+      "tamanho": 185,
+      "sha": "1595df89ccf1810f3aec4c71f51220c207e15a50",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/saude/registrar-sono.js",
+      "tamanho": 633,
+      "sha": "cae3051e9065bf2147f7fbe12b5cc614c803059f",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/saude/registrar-sono.py",
+      "tamanho": 395,
+      "sha": "4bd873380249288840b707c595fba95bc073c047",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/saude/registrar-sono.schema.json",
+      "tamanho": 182,
+      "sha": "eb6d0567484656bdaf38c74042fcf42d43c8f4fb",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/corpo/evolucao-corpo.js",
+      "tamanho": 633,
+      "sha": "3cf4fb6d38c1e33e4df0a86b22ea036a24d3928b",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/corpo/evolucao-corpo.py",
+      "tamanho": 395,
+      "sha": "1eb4ef541b6a43121724dd9c11e904afbb60c239",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/corpo/evolucao-corpo.schema.json",
+      "tamanho": 182,
+      "sha": "43aa71ee18fff23d6abb45d64c753ca442e0c5aa",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/corpo/imc.js",
+      "tamanho": 578,
+      "sha": "aa7e3694788be34163cb7ebca2efd960f587a88c",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/corpo/imc.py",
+      "tamanho": 362,
+      "sha": "d9c074b28fa8024771d4aa28c7e12dca569e798b",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/corpo/imc.schema.json",
+      "tamanho": 171,
+      "sha": "abdb4ffa7aa17bc30074ce65cd7cdede224c7f63",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/corpo/medidas-corpo.js",
+      "tamanho": 628,
+      "sha": "d8cc50491159f6497cf4fb8e8b042eee32b9fa22",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/corpo/medidas-corpo.py",
+      "tamanho": 392,
+      "sha": "670556020e1d252b71fe195723e193f67d8ca48f",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/corpo/medidas-corpo.schema.json",
+      "tamanho": 181,
+      "sha": "870b191a4f6b86e58f778f7aa9bbf57f06282aa0",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/corpo/postura-base.js",
+      "tamanho": 623,
+      "sha": "9a4b196f7f3871897edd915684b765f0205a3256",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/corpo/postura-base.py",
+      "tamanho": 389,
+      "sha": "6ed592742c9aea131f546253c23425a01c8b7a27",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/corpo/postura-base.schema.json",
+      "tamanho": 180,
+      "sha": "66a09b80041c348a7d7b5e9b6618281800ff080b",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/corpo/respiracao.js",
+      "tamanho": 613,
+      "sha": "59a38ef38d15988fbabd36d448bbcda8d6418f94",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/corpo/respiracao.py",
+      "tamanho": 383,
+      "sha": "4e974f3c5def623f63a9d842ceb3a2e0b9bd6e07",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/corpo/respiracao.schema.json",
+      "tamanho": 178,
+      "sha": "4a79a982c2204b7eb82e6cfd1b424ff1d4d5d0a2",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/cuidado/diario-bem-estar.js",
+      "tamanho": 651,
+      "sha": "192c89a69412f2f88d6183b9892c4252051edd47",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/cuidado/diario-bem-estar.py",
+      "tamanho": 405,
+      "sha": "4b2df7656f5a130353a229189452c00bcfbf3707",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/cuidado/diario-bem-estar.schema.json",
+      "tamanho": 186,
+      "sha": "d7255e3df530a1d00a513f6da9d7f07deb750392",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/cuidado/lembrete-cuidado.js",
+      "tamanho": 651,
+      "sha": "d399158ce26a9dbb82f47a821dddc622ce269607",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/cuidado/lembrete-cuidado.py",
+      "tamanho": 405,
+      "sha": "10aae10a6c9e9c6c16fce384470000e1c87a097a",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/cuidado/lembrete-cuidado.schema.json",
+      "tamanho": 186,
+      "sha": "7513faa6e4b1b9c0a98c5b5383068edc0b72e25b",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/cuidado/meta-saude.js",
+      "tamanho": 621,
+      "sha": "da59349a8478d777f588a6366591f15449b4ddb4",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/cuidado/meta-saude.py",
+      "tamanho": 387,
+      "sha": "e51dc9a9ab4ee9a2c46ecf979782bb50978d2d84",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/cuidado/meta-saude.schema.json",
+      "tamanho": 180,
+      "sha": "e123701280d7ed2200f294704be71cf7214e9298",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/cuidado/rotina-cabelo.js",
+      "tamanho": 636,
+      "sha": "880d8fba083740a40cf11c85416f5dff0238cd24",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/cuidado/rotina-cabelo.py",
+      "tamanho": 396,
+      "sha": "e84b81002adc2c582521fc74f3742ac0fdacd7b0",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/cuidado/rotina-cabelo.schema.json",
+      "tamanho": 183,
+      "sha": "162f8608c8be9c6ef8b8c47d63294bc2974a1fa3",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/cuidado/rotina-pele.js",
+      "tamanho": 626,
+      "sha": "355b8392deac730feab9909146e7198642cfc158",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/cuidado/rotina-pele.py",
+      "tamanho": 390,
+      "sha": "d2b01dba9c9968e500cc5d8ff35a78461fb768be",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/cuidado/rotina-pele.schema.json",
+      "tamanho": 181,
+      "sha": "a56a2a1d58e639d9f5947bcb382e4bcdd0657ca1",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/graficos/comparar-periodo.js",
+      "tamanho": 655,
+      "sha": "100fe13c4fa311dd0462c65a7aef44aba181749a",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/graficos/comparar-periodo.py",
+      "tamanho": 407,
+      "sha": "0662d9bb5ad6895925a71636292ca527c09d115a",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/graficos/comparar-periodo.schema.json",
+      "tamanho": 187,
+      "sha": "a68686ba91a52be3a5e8cad83eb4d5fd743a0e38",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/graficos/exportar-saude.js",
+      "tamanho": 645,
+      "sha": "b2b15bb1b91eb020af24a3b8a0ddae0f3f719c78",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/graficos/exportar-saude.py",
+      "tamanho": 401,
+      "sha": "7e1893f483a7dd32f117ecb789ebee3b722320da",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/graficos/exportar-saude.schema.json",
+      "tamanho": 185,
+      "sha": "41731b63a90c73bd15dcff6d91779664571c880f",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/graficos/grafico-medidas.js",
+      "tamanho": 650,
+      "sha": "bf4fc50f39006f173266352e6cd7908d28f3e2f8",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/graficos/grafico-medidas.py",
+      "tamanho": 404,
+      "sha": "d3f3e51b92420f7698f4ea6d06c30519e9c96239",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/graficos/grafico-medidas.schema.json",
+      "tamanho": 186,
+      "sha": "f4efaa593e35d70fac032b4bd63f31a9b2576611",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/graficos/grafico-peso.js",
+      "tamanho": 635,
+      "sha": "cfb8b2b0d77469b49a04e0dfe22f7538971b3a5a",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/graficos/grafico-peso.py",
+      "tamanho": 395,
+      "sha": "890f12f665dbc295c49832b2c03a6736175b33e4",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/graficos/grafico-peso.schema.json",
+      "tamanho": 183,
+      "sha": "5886aa561fa2d9ace9a0f86bcb9880f250cff983",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/graficos/grafico-sono.js",
+      "tamanho": 635,
+      "sha": "fce85e34e3b5504f83904a9bf7a5e7962cdf7fc0",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/graficos/grafico-sono.py",
+      "tamanho": 395,
+      "sha": "39d30608a9ae7c7f93742c6af9cc69829dc2322b",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/modulos/graficos/grafico-sono.schema.json",
+      "tamanho": 183,
+      "sha": "7a1978be4be89c7662f33cc47324d9e0ac3e8beb",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/testes/corpo-evolucao-corpo.md",
+      "tamanho": 163,
+      "sha": "13ca60804899213ee0337050feca05122cb818c8",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/testes/corpo-imc.md",
+      "tamanho": 141,
+      "sha": "a2f67a8d20775ef2c46c59a81edd0058502367c0",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/testes/corpo-medidas-corpo.md",
+      "tamanho": 161,
+      "sha": "ed629318b56f02edf7bef8bd9360e656e504b80f",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/testes/corpo-postura-base.md",
+      "tamanho": 159,
+      "sha": "e8e29bceb3d33fbc4ec5757c2182cda852de0327",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/testes/corpo-respiracao.md",
+      "tamanho": 155,
+      "sha": "76a491951962a3f60902400014abeaebe1dfb8b9",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/testes/cuidado-diario-bem-estar.md",
+      "tamanho": 167,
+      "sha": "7771e241ee2f153cb8c92bbf536a69e5fdf50df5",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/testes/cuidado-lembrete-cuidado.md",
+      "tamanho": 167,
+      "sha": "80ca93e7e56268720766d2ee84d0a99b82bc14be",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/testes/cuidado-meta-saude.md",
+      "tamanho": 155,
+      "sha": "313372db0aa0edeb587f4c70dd9635294de5a7e3",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/testes/cuidado-rotina-cabelo.md",
+      "tamanho": 161,
+      "sha": "aba64edea3a119bdf3d1784b45082ecb6bff41a1",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/testes/cuidado-rotina-pele.md",
+      "tamanho": 157,
+      "sha": "5c92fbc5994af02b41ce91acf6b52dc2101255c4",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/testes/graficos-comparar-periodo.md",
+      "tamanho": 167,
+      "sha": "81327229b43bdb5a0d2a0a9c816358ab7d471aa2",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/testes/graficos-exportar-saude.md",
+      "tamanho": 163,
+      "sha": "cd7c08191e1f0b1997f6e9fafff7f52eb1e3bc5e",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/testes/graficos-grafico-medidas.md",
+      "tamanho": 165,
+      "sha": "d48fcd9ef867a99505b83fe8581d3f8591d76e1c",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/testes/graficos-grafico-peso.md",
+      "tamanho": 159,
+      "sha": "206e95ca7ac644bb793f775639b788be5e485ed2",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/testes/graficos-grafico-sono.md",
+      "tamanho": 159,
+      "sha": "64602261d26e485fa6987d3d67ea1ee093111749",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/testes/saude-historico-saude.md",
+      "tamanho": 165,
+      "sha": "3a2eadd796d3dd86d9ae677c5cc2314fc47891e5",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/testes/saude-registrar-agua.md",
+      "tamanho": 163,
+      "sha": "61fa0a6d5732b85504e27b5b0326b33c5ae94c33",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/testes/saude-registrar-peso.md",
+      "tamanho": 163,
+      "sha": "152d347d9e361a2da44048d2b56bfd41815e739c",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/testes/saude-registrar-pressao.md",
+      "tamanho": 169,
+      "sha": "9cf4d73598765b81ad23a9938305433b0a8f6d9b",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/testes/saude-registrar-sono.md",
+      "tamanho": 163,
+      "sha": "dabcb1698a36a2577164ea65d8e3db09478b6a2e",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/reconhecimento-geral/README.md",
+      "tamanho": 834,
+      "sha": "fb8b0fd92a8be604801cfed1aa75d68ba3b1feda",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/reconhecimento-geral/cerebro-aprendizado.js",
+      "tamanho": 1503,
+      "sha": "d8872329be8f417d48420ac08ae3e45d090de627",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/reconhecimento-geral/cerebro-aprendizado.py",
+      "tamanho": 934,
+      "sha": "f4020ad7a6a91c4adf7f46bde01719dbae5350ee",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/reconhecimento-geral/identificador-intencao.js",
+      "tamanho": 1212,
+      "sha": "51bb1e1e50281fc4ef37bde36dc9f1ce2ebd0386",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/reconhecimento-geral/identificador-intencao.py",
+      "tamanho": 1078,
+      "sha": "eab2cae7d43f0273fc9a8974208535e4c3b7a6d5",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/reconhecimento-geral/index.html",
+      "tamanho": 12921,
+      "sha": "8ec59d10b8ef954d30c57c3561514322abe31d78",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "pagina",
+      "extensao": "html",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/reconhecimento-geral/indice-criacoes.json",
+      "tamanho": 3618,
+      "sha": "a74e6c3bc06791ff8a68b6487985b00339db4db0",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/reconhecimento-geral/kod-konector-tempo-real.js",
+      "tamanho": 1843,
+      "sha": "8f178bf4f87b2cb549715c3bbb5a67d0396cf1ec",
+      "dona": "kod",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/reconhecimento-geral/manifesto-aprendizado.json",
+      "tamanho": 4812,
+      "sha": "267cafa3ec248bfa04d2bc525d097c7d35cb0a8a",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/reconhecimento-geral/manifesto-reconhecimento.json",
+      "tamanho": 2421,
+      "sha": "3ebe84aa8251d59ffe4dd24818be00b98f22f4f6",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/reconhecimento-geral/mapa-geral.js",
+      "tamanho": 12644,
+      "sha": "40d6b376396142dfa3447692b61fde45fd881ce9",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/reconhecimento-geral/mapa-geral.json",
+      "tamanho": 12624,
+      "sha": "f6d86ab3777ee5e9ecfba324bd58d7992998df27",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/reconhecimento-geral/teste-reconhecimento.mjs",
+      "tamanho": 570,
+      "sha": "2d146d226b6619bd897ab5c36cddc15fe2fc9cc8",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "mjs",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kalma",
+      "caminho": "funcionamento-real/reconhecimento-geral/treinamento-da-ia.json",
+      "tamanho": 1998,
+      "sha": "932e4926779e779646280d7bc753a5bbea8da37b",
+      "dona": "kalma",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    }
+  ],
+  "funcoes": [],
+  "criacoes": [
+    {
+      "repo": "alfa",
+      "dona": "alfa",
+      "caminho": "laboratorio/renderizador.html"
+    },
+    {
+      "repo": "alfa",
+      "dona": "alfa",
+      "caminho": "prompt-master/"
+    },
+    {
+      "repo": "alfa",
+      "dona": "alfa",
+      "caminho": "cerebro/"
+    },
+    {
+      "repo": "alfa",
+      "dona": "alfa",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kai",
+      "dona": "kai",
+      "caminho": "prompt-master/index.html"
+    },
+    {
+      "repo": "kai",
+      "dona": "kai",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kbd",
+      "dona": "kbd",
+      "caminho": "versoes/interna/logica/"
+    },
+    {
+      "repo": "kbd",
+      "dona": "kbd",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kor",
+      "dona": "kor",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "konversa",
+      "dona": "konversa",
+      "caminho": "index.html (dicionario de pronuncia)"
+    },
+    {
+      "repo": "konversa",
+      "dona": "konversa",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "keditor",
+      "dona": "keditor",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "sok",
+      "dona": "sok",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "forja",
+      "dona": "forja",
+      "caminho": "k-onvertor/"
+    },
+    {
+      "repo": "forja",
+      "dona": "forja",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "omega",
+      "dona": "omega",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "sistemak",
+      "dona": "sistemak",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "ktp",
+      "dona": "ktp",
+      "caminho": "versoes/interna/treinamento/"
+    },
+    {
+      "repo": "ktp",
+      "dona": "ktp",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kafortunado",
+      "dona": "kafortunado",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kalma",
+      "dona": "kalma",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kloja",
+      "dona": "kloja",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "komfome",
+      "dona": "komfome",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "klone",
+      "dona": "klone",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kod",
+      "dona": "kod",
+      "caminho": "linguagem/"
+    },
+    {
+      "repo": "kod",
+      "dona": "kod",
+      "caminho": "funcionamento-real/"
+    }
+  ],
+  "resumo": {
+    "repositorios": 17,
+    "arquivos": 103,
+    "funcoes": 0,
+    "criacoes": 26,
+    "conteudosLidos": 0
+  },
+  "nota": "Indice inicial gerado do que ja e conhecido deste repositorio e das criacoes das 17 IAs. Ao abrir a pagina, o indexador le a arvore real dos 17 repositorios e atualiza este entendimento automaticamente."
+}

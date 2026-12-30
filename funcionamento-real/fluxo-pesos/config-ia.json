@@ -1,0 +1,22 @@
+{
+  "ia": "K-ALMA",
+  "fala": "Kalma",
+  "repo": "korvil-app/kalma",
+  "funcao": "saude e beleza",
+  "faz": "saude, corpo, beleza, cuidado",
+  "pagina": "https://korvil-app.github.io/kalma/funcionamento-real/fluxo-pesos/",
+  "papelNoFluxo": "entende o proprio repo e todos, aprende com o uso e alimenta o Alfa",
+  "sequencia": [
+    "alfa guarda e lembra",
+    "kai entende, decide e comanda",
+    "kbd monta logica e codigo",
+    "kor ve camera, tela e imagem",
+    "konversa fala, ouve e traduz",
+    "forja constroi e instala",
+    "omega executa e conclui",
+    "ktp treina todas",
+    "alfa aprende e atualiza os pesos"
+  ],
+  "todasAoMesmoTempo": true,
+  "combinacoesPossiveisPorIdeia": 65536
+}
